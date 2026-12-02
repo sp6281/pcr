@@ -1,0 +1,8 @@
+{
+  "name": "HelixLab PCR",
+  "description": "Interactive A-level OCR A Biology simulator for Polymerase Chain Reaction (PCR) strand dynamics and DNA gel electrophoresis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
